@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import SilvesterSection from "@/components/SilvesterSection";
 import AboutLocationSection from "@/components/AboutLocationSection";
 import HappyHourSection from "@/components/HappyHourSection";
 import GroupReservationSection from "@/components/GroupReservationSection";
@@ -41,6 +42,7 @@ const Index = () => {
     <main className="min-h-screen">
       <Navbar />
       <HeroSection />
+      <SilvesterSection />
       <AboutLocationSection />
       <HappyHourSection />
       <GroupReservationSection />
